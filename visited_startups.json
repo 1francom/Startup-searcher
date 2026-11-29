@@ -881,6 +881,7 @@
     "https://www.startbase.com/interviews/moegliche-auswirkungen-eines-digitalen-euros-auf-die-internationalisierungsvorhaben-deutscher-entrepreneurs",
     "https://www.startbase.com/interviews/tomorrow-university-warum-eine-hochschule-der-zukunft-nach-wildau-kommt",
     "https://www.startbase.com/interviews/ulrich-scheppan-vorstandsvorsitzender-investitionsbank-des-landes-brandenburg-ilb-zur-aktuellen-lage-der-start-up-szene-in-brandenburg",
+    "https://www.startbase.com/interviews/von-der-forschung-zur-gruendung-gruenderinnen-und-gruender-brauchen-ein-sprachrohr",
     "https://www.startbase.com/interviews/wie-martina-klement-brandenburg-zum-gewinner-des-technologischen-wandels-machen-will",
     "https://www.startbase.com/interviews/wir-brauchen-nicht-mehr-startups-wir-brauchen-bessere-unternehmenskonzepte",
     "https://www.startbase.com/meinung/ankerkunde-schlaegt-den-ankerinvestor",
@@ -12591,7 +12592,15 @@
       "source": "Startbase",
       "resolved": false,
       "discovered_at": "2026-11-28T22:26:49.704959+00:00"
+    },
+    {
+      "name": "Von der Forschung zur Gründung: Gründerinnen und Gründer brauchen ein Sprachrohr",
+      "website": "https://www.startbase.com/interviews/von-der-forschung-zur-gruendung-gruenderinnen-und-gruender-brauchen-ein-sprachrohr/",
+      "key": "https://www.startbase.com/interviews/von-der-forschung-zur-gruendung-gruenderinnen-und-gruender-brauchen-ein-sprachrohr",
+      "source": "Startbase",
+      "resolved": false,
+      "discovered_at": "2026-11-29T22:37:25.934577+00:00"
     }
   ],
-  "last_run": "2026-11-28T22:26:49.705159+00:00"
+  "last_run": "2026-11-29T22:37:25.934937+00:00"
 }
