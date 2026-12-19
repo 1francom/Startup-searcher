@@ -960,6 +960,7 @@
     "https://www.deutsche-startups.de/2026/12/18/bergfuerst-crowdinvesting-cloover-better-ventures-nina-kani-solar-materials",
     "https://www.deutsche-startups.de/2026/12/18/die-rechnung-die-du-zahlst-bevor-du-bezahlt-wirst",
     "https://www.deutsche-startups.de/2026/12/18/fittaste-zwei-koepfe-eine-million-euro-monatsumsatz",
+    "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub",
     "https://www.startbase.com/about/partner/sponsored/was-schenkt-man-einem-ceo-oder-vc-der-schon-alles-hat-vielleicht-eine-lokomotive",
     "https://www.startbase.com/about/partner/sponsored/wenn-aus-dem-wohnzimmerteppich-eine-abenteuerwelt-wird-warum-maerklin-start-up-kinder-und-eltern-gleichermassen-begeistert",
     "https://www.startbase.com/interviews/bin-ein-investorennetzwerk-fuer-die-naechste-unternehmensgeneration-brandenburgs",
@@ -1375,6 +1376,7 @@
     "https://www.startbase.com/portraits/boomerent-wie-zwei-gruender-mit-ki-den-intransparenten-immobilienmarkt-aufmischen",
     "https://www.startbase.com/portraits/connect-learn-grow-wie-femella-die-women-oftomorrow-miteinander-verbindet",
     "https://www.startbase.com/portraits/evorimo-automatisiert-den-immobilienverkauf-ohnemakler",
+    "https://www.startbase.com/portraits/foldy-wie-ein-startup-mit-ki-den-privaten-papierkram-vereinfachen-will",
     "https://www.startbase.com/portraits/from-classroom-to-cap-table-howinnovis-vc-is-shaping-munichs-nextgeneration-of-venture-capital",
     "https://www.startbase.com/portraits/lumalod-wenn-die-kamera-weiss-welches-foto-noch-fehlt",
     "https://www.startbase.com/portraits/mut-braucht-einen-ort-wie-das-young-founders-network-aus-ideen-startups-macht",
@@ -14220,7 +14222,23 @@
       "source": "Startbase",
       "resolved": false,
       "discovered_at": "2026-12-18T20:26:47.060167+00:00"
+    },
+    {
+      "name": "+++ Forto +++ Auterion +++ The Quality Group +++ Beo Energy +++ Cloover +++ simpleclub +++",
+      "website": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub/",
+      "key": "https://www.deutsche-startups.de/2026/12/19/forto-auterion-the-quality-group-beo-energy-cloover-simpleclub",
+      "source": "deutsche-startups.de",
+      "resolved": false,
+      "discovered_at": "2026-12-19T19:42:16.423802+00:00"
+    },
+    {
+      "name": "Foldy: Wie ein Startup mit KI den privaten Papierkram vereinfachen will",
+      "website": "https://www.startbase.com/portraits/foldy-wie-ein-startup-mit-ki-den-privaten-papierkram-vereinfachen-will/",
+      "key": "https://www.startbase.com/portraits/foldy-wie-ein-startup-mit-ki-den-privaten-papierkram-vereinfachen-will",
+      "source": "Startbase",
+      "resolved": false,
+      "discovered_at": "2026-12-19T19:42:16.423824+00:00"
     }
   ],
-  "last_run": "2026-12-18T20:26:47.060376+00:00"
+  "last_run": "2026-12-19T19:42:16.424059+00:00"
 }
