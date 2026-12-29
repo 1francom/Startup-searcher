@@ -33,6 +33,7 @@
     "apex-signal.tech",
     "app.lernedeutsch.online",
     "aqls.eu",
+    "arbinomos.com",
     "arcos.eu",
     "arflo.io",
     "arveum.ai",
@@ -66,6 +67,7 @@
     "clara-agent.de",
     "cloudginny.com",
     "clubgefuehle.de",
+    "collatio.de",
     "comena.ai",
     "complianty.de",
     "coswap.fi",
@@ -977,6 +979,7 @@
     "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures",
     "https://www.deutsche-startups.de/2026/12/23/too-little-too-late-deutschland-braucht-eine-gruenderstrategie",
     "https://www.deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter",
+    "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten",
     "https://www.startbase.com/about/partner/sponsored/was-schenkt-man-einem-ceo-oder-vc-der-schon-alles-hat-vielleicht-eine-lokomotive",
     "https://www.startbase.com/about/partner/sponsored/wenn-aus-dem-wohnzimmerteppich-eine-abenteuerwelt-wird-warum-maerklin-start-up-kinder-und-eltern-gleichermassen-begeistert",
     "https://www.startbase.com/interviews/bin-ein-investorennetzwerk-fuer-die-naechste-unternehmensgeneration-brandenburgs",
@@ -1069,6 +1072,7 @@
     "https://www.startbase.com/news/calliora-erhaelt-6-millionen-dollar-fuer-ki-plattform-fuer-krankenhausfinanzen",
     "https://www.startbase.com/news/callosum-sammelt-100-millionen-us-dollar-in-seed-runde-ein",
     "https://www.startbase.com/news/cambridge-aerospace-sammelt-300-mio-us-dollar-ein-und-erreicht-34-mrd-us-dollar-bewertung",
+    "https://www.startbase.com/news/canify-gewinnt-ausschreibung-in-luxemburg",
     "https://www.startbase.com/news/catalym-holt-sich-1408-millionen-euro-in-series-e",
     "https://www.startbase.com/news/cellbox-solutions-schliesst-series-a-finanzierung-ueber-fuenf-millionen-euro-ab",
     "https://www.startbase.com/news/ceregate-schliesst-ueberzeichnete-series-c-runde",
@@ -1361,6 +1365,7 @@
     "https://www.startbase.com/news/ubitium-erhaelt-14-millionen-dollar-fuer-universellen-ki-prozessor-aus-duesseldorf",
     "https://www.startbase.com/news/unicorn-moss-berliner-fintech-knackt-milliardenbewertung-nach-series-c",
     "https://www.startbase.com/news/unisieve-erhaelt-9-millionen-dollar-fuer-industrielle-membrantechnologie",
+    "https://www.startbase.com/news/unqorkai-lifeboat-soll-unternehmen-bei-cyberangriffen-handlungsfaehig-halten",
     "https://www.startbase.com/news/unternehmertum-microsoft-nvidia-und-infineon-starten-accelerator-fuer-physical-ai-startups",
     "https://www.startbase.com/news/urban-ray-sammelt-acht-millionen-euro-ein",
     "https://www.startbase.com/news/valkyrie-dynamics-erhaelt-eine-million-euro-fuer-drohnenabwehr",
@@ -1447,6 +1452,7 @@
     "kibundo.de",
     "kint.pro",
     "kipti.app",
+    "kivenio.com",
     "klao.eu",
     "klared.com",
     "klarvus.de",
@@ -1564,11 +1570,13 @@
     "silvernova.ai",
     "simheart.de",
     "skabe-ugc.com",
+    "skalvar.de",
     "skylance.tech",
     "skylanx.ai",
     "skyxwash.de",
     "snap-fusion.com",
     "sobbatical.com",
+    "solidlabs.com",
     "solistiq.com",
     "sonntagenergy.com",
     "sorala.de",
@@ -14490,7 +14498,71 @@
       "source": "Gründerszene",
       "resolved": false,
       "discovered_at": "2026-12-25T21:15:06.576707+00:00"
+    },
+    {
+      "name": "Arbinomos",
+      "website": "https://www.arbinomos.com/",
+      "key": "arbinomos.com",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-29T00:35:47.292445+00:00"
+    },
+    {
+      "name": "collatio",
+      "website": "https://www.collatio.de/",
+      "key": "collatio.de",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-29T00:35:47.292468+00:00"
+    },
+    {
+      "name": "Solid Labs",
+      "website": "https://www.solidlabs.com/",
+      "key": "solidlabs.com",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-29T00:35:47.292476+00:00"
+    },
+    {
+      "name": "Sklavar Technologies",
+      "website": "http://skalvar.de/",
+      "key": "skalvar.de",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-29T00:35:47.292481+00:00"
+    },
+    {
+      "name": "kivenio",
+      "website": "https://kivenio.com/",
+      "key": "kivenio.com",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-29T00:35:47.292486+00:00"
+    },
+    {
+      "name": "SportsTech-Startups, die alle kennen sollten",
+      "website": "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten/",
+      "key": "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten",
+      "source": "deutsche-startups.de",
+      "resolved": false,
+      "discovered_at": "2026-12-29T00:35:47.292492+00:00"
+    },
+    {
+      "name": "Canify gewinnt Ausschreibung in Luxemburg",
+      "website": "https://www.startbase.com/news/canify-gewinnt-ausschreibung-in-luxemburg/",
+      "key": "https://www.startbase.com/news/canify-gewinnt-ausschreibung-in-luxemburg",
+      "source": "Startbase",
+      "resolved": false,
+      "discovered_at": "2026-12-29T00:35:47.292520+00:00"
+    },
+    {
+      "name": "Cyberangriffen handlungsfähig halten",
+      "website": "https://www.startbase.com/news/unqorkai-lifeboat-soll-unternehmen-bei-cyberangriffen-handlungsfaehig-halten/",
+      "key": "https://www.startbase.com/news/unqorkai-lifeboat-soll-unternehmen-bei-cyberangriffen-handlungsfaehig-halten",
+      "source": "Startbase",
+      "resolved": false,
+      "discovered_at": "2026-12-29T00:35:47.292531+00:00"
     }
   ],
-  "last_run": "2026-12-27T20:31:09.618593+00:00"
+  "last_run": "2026-12-29T00:35:47.292821+00:00"
 }
