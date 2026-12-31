@@ -93,6 +93,7 @@
     "echoryflow.com",
     "elevateone.ai",
     "elevatry.ai",
+    "elsterbot.de",
     "elterncrew.de",
     "elviorobotics.com",
     "emori.app",
@@ -107,6 +108,7 @@
     "faceledger.ai",
     "familystories.love",
     "farmvizion.com",
+    "feeds.eu",
     "fideno.io",
     "fieldbrain.io",
     "finches.ai",
@@ -579,6 +581,7 @@
     "https://www.businessinsider.de/gruenderszene/thelen-vier-jungs-in-der-garage-so-liefen-die-ersten-jahre-der-flugtaxi-hoffnung-lilium",
     "https://www.businessinsider.de/gruenderszene/this-is-a-money-printing-machine-thelen-investiert-bei-dhdl-in-move2pay-doch-der-deal-platzt",
     "https://www.businessinsider.de/gruenderszene/tiktok-als-umsatztreiber-geht-die-rechnung-fuer-startups-auf",
+    "https://www.businessinsider.de/gruenderszene/toni-kroos-icon-league-wechselt-den-besitzer-das-aendert-sich/18p80t9",
     "https://www.businessinsider.de/gruenderszene/top-entwickler-jeff-dean-verlaesst-google-und-gruendet-unicorn",
     "https://www.businessinsider.de/gruenderszene/top-startups-2026-diese-20-praegen-deutschlands-zukunft",
     "https://www.businessinsider.de/gruenderszene/trade-republic-darum-schweigt-brad-pitt-in-der-millionenkampagne",
@@ -987,6 +990,7 @@
     "https://www.deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter",
     "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten",
     "https://www.deutsche-startups.de/2026/12/29/11-koelner-startups-die-zuletzt-bei-vcs-punkten-konnten",
+    "https://www.deutsche-startups.de/2026/12/30/wenn-gruenderinnen-ploetzlich-nicht-mehr-dasselbe-wollen",
     "https://www.startbase.com/about/partner/sponsored/was-schenkt-man-einem-ceo-oder-vc-der-schon-alles-hat-vielleicht-eine-lokomotive",
     "https://www.startbase.com/about/partner/sponsored/wenn-aus-dem-wohnzimmerteppich-eine-abenteuerwelt-wird-warum-maerklin-start-up-kinder-und-eltern-gleichermassen-begeistert",
     "https://www.startbase.com/interviews/bin-ein-investorennetzwerk-fuer-die-naechste-unternehmensgeneration-brandenburgs",
@@ -1295,6 +1299,7 @@
     "https://www.startbase.com/news/rabot-energy-mit-50-millionen-euro-series-b",
     "https://www.startbase.com/news/raiffeisen-investor-elevator-ventures-steigt-bei-schweizer-fintech-rivero-ein",
     "https://www.startbase.com/news/re-twin-energy-erhaelt-45-millionen-euro-fuer-digitale-zwillinge-von-batteriespeichern",
+    "https://www.startbase.com/news/reaktor-wildau-ein-jahr-voller-gruendergeist-grosser-ideen-und-gelebter-community",
     "https://www.startbase.com/news/redalpine-schliesst-neuen-250-millionen-dollar-fonds",
     "https://www.startbase.com/news/reebuild-holt-sich-3-millionen-euro-fuer-ki-automatisierung-in-der-baubranche",
     "https://www.startbase.com/news/refined-diagnostics-sammelt-29-millionen-euro-ein-und-bereitet-markteintritt-fuer-ki-gestuetzte-krebsdiagnostik-vor",
@@ -1572,12 +1577,14 @@
     "sapientec.eu",
     "saymotive.de",
     "sci2sci.com",
+    "screenlessapp.com",
     "selbstverwalten.com",
     "semanticworks.de",
     "senani.de",
     "seppy.de",
     "serwas-heizung.at",
     "sheap.app",
+    "sheforms.de",
     "sherpahq.ai",
     "signteq.io",
     "sikia.ai",
@@ -1599,6 +1606,7 @@
     "spree-monitoring.de",
     "square8.ai",
     "stabley.io",
+    "starforge.energy",
     "stauraumheld.de",
     "sudzero.de",
     "surgalfa.com",
@@ -14688,7 +14696,71 @@
       "source": "Startbase",
       "resolved": false,
       "discovered_at": "2026-12-30T23:49:14.505299+00:00"
+    },
+    {
+      "name": "Entourage World übernimmt The Icon League: Toni Kroos steigt aus, Elias Nerlich bleibt an Bord",
+      "website": "https://www.businessinsider.de/gruenderszene/toni-kroos-icon-league-wechselt-den-besitzer-das-aendert-sich/18p80t9/",
+      "key": "https://www.businessinsider.de/gruenderszene/toni-kroos-icon-league-wechselt-den-besitzer-das-aendert-sich/18p80t9",
+      "source": "Gründerszene",
+      "resolved": false,
+      "discovered_at": "2026-12-31T21:47:53.435387+00:00"
+    },
+    {
+      "name": "Screenless",
+      "website": "https://screenlessapp.com/",
+      "key": "screenlessapp.com",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-31T21:47:53.435409+00:00"
+    },
+    {
+      "name": "Starforge",
+      "website": "https://www.starforge.energy/",
+      "key": "starforge.energy",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-31T21:47:53.435416+00:00"
+    },
+    {
+      "name": "Elsterbot",
+      "website": "https://www.elsterbot.de/",
+      "key": "elsterbot.de",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-31T21:47:53.435421+00:00"
+    },
+    {
+      "name": "Sheforms",
+      "website": "http://www.sheforms.de/",
+      "key": "sheforms.de",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-31T21:47:53.435427+00:00"
+    },
+    {
+      "name": "Feeds",
+      "website": "https://feeds.eu/",
+      "key": "feeds.eu",
+      "source": "deutsche-startups.de",
+      "resolved": true,
+      "discovered_at": "2026-12-31T21:47:53.435432+00:00"
+    },
+    {
+      "name": "Wenn Gründer:innen plötzlich nicht mehr dasselbe wollen",
+      "website": "https://www.deutsche-startups.de/2026/12/30/wenn-gruenderinnen-ploetzlich-nicht-mehr-dasselbe-wollen/",
+      "key": "https://www.deutsche-startups.de/2026/12/30/wenn-gruenderinnen-ploetzlich-nicht-mehr-dasselbe-wollen",
+      "source": "deutsche-startups.de",
+      "resolved": false,
+      "discovered_at": "2026-12-31T21:47:53.435437+00:00"
+    },
+    {
+      "name": "Reaktor Wildau: Ein Jahr voller Gründergeist, großer Ideen und gelebter Community",
+      "website": "https://www.startbase.com/news/reaktor-wildau-ein-jahr-voller-gruendergeist-grosser-ideen-und-gelebter-community/",
+      "key": "https://www.startbase.com/news/reaktor-wildau-ein-jahr-voller-gruendergeist-grosser-ideen-und-gelebter-community",
+      "source": "Startbase",
+      "resolved": false,
+      "discovered_at": "2026-12-31T21:47:53.435441+00:00"
     }
   ],
-  "last_run": "2026-12-30T23:49:14.505585+00:00"
+  "last_run": "2026-12-31T21:47:53.435685+00:00"
 }
