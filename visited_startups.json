@@ -988,8 +988,10 @@
     "https://www.deutsche-startups.de/2026/12/23/quantum-systems-decacorn-pivot-equitypitcher-ventures-drafted-ventures",
     "https://www.deutsche-startups.de/2026/12/23/too-little-too-late-deutschland-braucht-eine-gruenderstrategie",
     "https://www.deutsche-startups.de/2026/12/24/frohe-weihnachten-decacorns-defensetech-startup-bingo-oviva-hellobetter",
+    "https://www.deutsche-startups.de/2026/12/28/5-neue-startups-arbinomos-collatio-solid-labs-skalvar-technologies-kivenio",
     "https://www.deutsche-startups.de/2026/12/28/sportstech-startups-die-alle-kennen-sollten",
     "https://www.deutsche-startups.de/2026/12/29/11-koelner-startups-die-zuletzt-bei-vcs-punkten-konnten",
+    "https://www.deutsche-startups.de/2026/12/29/5-neue-startups-klarbeats-ohrheld-compi-getteddy-movein24",
     "https://www.deutsche-startups.de/2026/12/30/wenn-gruenderinnen-ploetzlich-nicht-mehr-dasselbe-wollen",
     "https://www.startbase.com/about/partner/sponsored/was-schenkt-man-einem-ceo-oder-vc-der-schon-alles-hat-vielleicht-eine-lokomotive",
     "https://www.startbase.com/about/partner/sponsored/wenn-aus-dem-wohnzimmerteppich-eine-abenteuerwelt-wird-warum-maerklin-start-up-kinder-und-eltern-gleichermassen-begeistert",
@@ -14760,7 +14762,23 @@
       "source": "Startbase",
       "resolved": false,
       "discovered_at": "2026-12-31T21:47:53.435441+00:00"
+    },
+    {
+      "name": "5 neue Startups: KlarBeats, ohrheld, Compi, GetTeddy, AriaFlow",
+      "website": "https://www.deutsche-startups.de/2026/12/29/5-neue-startups-klarbeats-ohrheld-compi-getteddy-movein24/",
+      "key": "https://www.deutsche-startups.de/2026/12/29/5-neue-startups-klarbeats-ohrheld-compi-getteddy-movein24",
+      "source": "deutsche-startups.de",
+      "resolved": false,
+      "discovered_at": "2027-01-02T20:40:25.411564+00:00"
+    },
+    {
+      "name": "5 neue Startups: Arbinomos, collatio, Solid Labs, Skalvar Technologies, kivenio",
+      "website": "https://www.deutsche-startups.de/2026/12/28/5-neue-startups-arbinomos-collatio-solid-labs-skalvar-technologies-kivenio/",
+      "key": "https://www.deutsche-startups.de/2026/12/28/5-neue-startups-arbinomos-collatio-solid-labs-skalvar-technologies-kivenio",
+      "source": "deutsche-startups.de",
+      "resolved": false,
+      "discovered_at": "2027-01-02T20:40:25.411615+00:00"
     }
   ],
-  "last_run": "2027-01-01T22:04:37.814379+00:00"
+  "last_run": "2027-01-02T20:40:25.412069+00:00"
 }
